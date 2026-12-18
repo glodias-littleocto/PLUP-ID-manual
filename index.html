@@ -67,7 +67,6 @@ function draw(){
  c.drawImage(base,40,28,772,1218);
  const im=images.logo,k=Math.min(550/im.width,164/im.height);
  c.save();c.globalCompositeOperation='multiply';c.drawImage(im,426-im.width*k/2,178-im.height*k/2,im.width*k,im.height*k);c.restore();
- center(val('title'),303,22,363,700,navy,7);
  box(302,337,249,280,32,'white','#85cbd4');c.save();box(306,341,241,272,28,'#dfeef9');c.clip();
  const p=images.photo;
  if(p){let k=Math.max(241/p.width,272/p.height)*+$('zoom').value,w=p.width*k,h=p.height*k;c.drawImage(p,306+(241-w)*$('pan').value,341+(272-h)*$('tilt').value,w,h)}
